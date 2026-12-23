@@ -1,0 +1,730 @@
+{
+  "Version": "2019-10-30",
+  "StartAction": "c901236b-c1ff-46e9-bcb5-211c67a6b140",
+  "Metadata": {
+    "entryPointPosition": {
+      "x": -333.6,
+      "y": -500
+    },
+    "ActionMetadata": {
+      "TimeOut_SinAsesorDisponible": {
+        "position": {
+          "x": 2668.8,
+          "y": -176
+        },
+        "isFriendlyName": true
+      },
+      "Disconnect_SinAsesor": {
+        "position": {
+          "x": 3001.6,
+          "y": -84
+        },
+        "isFriendlyName": true
+      },
+      "Prompt_Salida_LoopMenuPrincipal": {
+        "position": {
+          "x": 2024.8,
+          "y": 310.4
+        },
+        "isFriendlyName": true
+      },
+      "692972e8-868f-4233-8fa9-c4497216ea80": {
+        "position": {
+          "x": 2341.6,
+          "y": 397.6
+        }
+      },
+      "c901236b-c1ff-46e9-bcb5-211c67a6b140": {
+        "position": {
+          "x": -216.8,
+          "y": -500.8
+        }
+      },
+      "740b8000-74e0-4ba3-8ccb-189ad27b2a94": {
+        "position": {
+          "x": 20.8,
+          "y": -521.6
+        },
+        "parameters": {
+          "QueueId": {
+            "displayName": "BasicQueue"
+          }
+        },
+        "queue": {
+          "text": "BasicQueue"
+        }
+      },
+      "Resp_CertificadosFinalizacion": {
+        "position": {
+          "x": 1454.4,
+          "y": -763.2
+        },
+        "isFriendlyName": true
+      },
+      "Resp_CursosDisponibles": {
+        "position": {
+          "x": 1306.4,
+          "y": -1376.8
+        },
+        "isFriendlyName": true
+      },
+      "Resp_ProcesoInscripcion": {
+        "position": {
+          "x": 1378.4,
+          "y": -1178.4
+        },
+        "isFriendlyName": true
+      },
+      "Prompt_Transferencia_Agente": {
+        "position": {
+          "x": 1553.6,
+          "y": -360
+        },
+        "isFriendlyName": true
+      },
+      "Prompt_Reintento_MenuPrincipal": {
+        "position": {
+          "x": 2023.2,
+          "y": 92
+        },
+        "isFriendlyName": true
+      },
+      "Configurar_Idioma_LATAM": {
+        "position": {
+          "x": 289.6,
+          "y": -528
+        },
+        "isFriendlyName": true,
+        "dynamicParams": []
+      },
+      "Loop_Reintentos_MenuPrincipal": {
+        "position": {
+          "x": 1397.6,
+          "y": 21.6
+        },
+        "isFriendlyName": true
+      },
+      "Submenu_Inscripciones": {
+        "position": {
+          "x": 940.8,
+          "y": -1237.6
+        },
+        "isFriendlyName": true,
+        "parameters": {
+          "LexV2Bot": {
+            "AliasArn": {
+              "displayName": "ProdAlias",
+              "useLexBotDropdown": true,
+              "lexV2BotName": "ConectaCompanyBot"
+            }
+          },
+          "LexTimeoutSeconds": {
+            "Text": {
+              "unit": 60
+            }
+          }
+        },
+        "useLexBotDropdown": true,
+        "lexV2BotName": "ConectaCompanyBot",
+        "lexV2BotAliasName": "ProdAlias",
+        "conditionMetadata": [
+          {
+            "id": "cc2b39c8-23be-421a-8449-dc13cc7a9d57",
+            "operator": {
+              "name": "Equals",
+              "value": "Equals",
+              "shortDisplay": "="
+            },
+            "value": "Sub_CursosDisponibles"
+          },
+          {
+            "id": "8117d048-6d49-462e-8c3f-0cb485d08b7a",
+            "operator": {
+              "name": "Equals",
+              "value": "Equals",
+              "shortDisplay": "="
+            },
+            "value": "Sub_ProcesoInscripcion"
+          }
+        ]
+      },
+      "MenuPrincipal_Lex": {
+        "position": {
+          "x": 632,
+          "y": -549.6
+        },
+        "isFriendlyName": true,
+        "parameters": {
+          "LexV2Bot": {
+            "AliasArn": {
+              "displayName": "ProdAlias",
+              "useLexBotDropdown": true,
+              "lexV2BotName": "ConectaCompanyBot"
+            }
+          },
+          "LexTimeoutSeconds": {
+            "Text": {
+              "unit": 60
+            }
+          }
+        },
+        "useLexBotDropdown": true,
+        "lexV2BotName": "ConectaCompanyBot",
+        "lexV2BotAliasName": "ProdAlias",
+        "conditionMetadata": [
+          {
+            "id": "5bce7d33-2617-4eaa-9e29-29c48978ea5f",
+            "operator": {
+              "name": "Equals",
+              "value": "Equals",
+              "shortDisplay": "="
+            },
+            "value": "Inscripciones"
+          },
+          {
+            "id": "1b5db902-a116-4ad9-a22e-1a4562c9f67f",
+            "operator": {
+              "name": "Equals",
+              "value": "Equals",
+              "shortDisplay": "="
+            },
+            "value": "CursosCapacitaciones"
+          },
+          {
+            "id": "b959979c-73d0-4a68-a975-c95dc3830e53",
+            "operator": {
+              "name": "Equals",
+              "value": "Equals",
+              "shortDisplay": "="
+            },
+            "value": "SoporteTecnico"
+          },
+          {
+            "id": "4cf3b6fa-26a1-4b9e-adbd-eab9c0c54334",
+            "operator": {
+              "name": "Equals",
+              "value": "Equals",
+              "shortDisplay": "="
+            },
+            "value": "InformacionFinanciera"
+          },
+          {
+            "id": "cbc7ac9a-ff29-465c-a34c-1ab4be1e2598",
+            "operator": {
+              "name": "Equals",
+              "value": "Equals",
+              "shortDisplay": "="
+            },
+            "value": "EquipoComercial"
+          },
+          {
+            "id": "ce4a2c9f-0f8a-4c2d-8477-b3014ed7ce0c",
+            "operator": {
+              "name": "Equals",
+              "value": "Equals",
+              "shortDisplay": "="
+            },
+            "value": "HablarConAgente"
+          }
+        ]
+      },
+      "Transferir_ColaAgente": {
+        "position": {
+          "x": 2342.4,
+          "y": -267.2
+        },
+        "isFriendlyName": true
+      },
+      "Submenu_Cursos": {
+        "position": {
+          "x": 949.6,
+          "y": -912.8
+        },
+        "isFriendlyName": true,
+        "parameters": {
+          "LexV2Bot": {
+            "AliasArn": {
+              "displayName": "ProdAlias",
+              "useLexBotDropdown": true,
+              "lexV2BotName": "ConectaCompanyBot"
+            }
+          },
+          "LexTimeoutSeconds": {
+            "Text": {
+              "unit": 60
+            }
+          }
+        },
+        "useLexBotDropdown": true,
+        "lexV2BotName": "ConectaCompanyBot",
+        "lexV2BotAliasName": "ProdAlias",
+        "conditionMetadata": [
+          {
+            "id": "11dd41db-e77e-41ab-863a-4fe779da9a1a",
+            "operator": {
+              "name": "Equals",
+              "value": "Equals",
+              "shortDisplay": "="
+            },
+            "value": "Sub_DuracionContenido"
+          },
+          {
+            "id": "202472ff-45d8-45fa-b5d3-6aac473e4e13",
+            "operator": {
+              "name": "Equals",
+              "value": "Equals",
+              "shortDisplay": "="
+            },
+            "value": "Sub_CertificadosFinalizacion"
+          }
+        ]
+      },
+      "Resp_DuracionContenido": {
+        "position": {
+          "x": 1449.6,
+          "y": -960.8
+        },
+        "isFriendlyName": true
+      }
+    },
+    "Annotations": [],
+    "name": "ConectaCompany_Chat_Bot_Flow",
+    "description": "",
+    "type": "contactFlow",
+    "status": "PUBLISHED",
+    "hash": {}
+  },
+  "Actions": [
+    {
+      "Parameters": {
+        "SkipWhenDTMFBufferEnabled": "false",
+        "Text": "En este momento nuestros asesores están ocupados. Intenta nuevamente más tarde."
+      },
+      "Identifier": "TimeOut_SinAsesorDisponible",
+      "Type": "MessageParticipant",
+      "Transitions": {
+        "NextAction": "Disconnect_SinAsesor",
+        "Errors": [
+          {
+            "NextAction": "Disconnect_SinAsesor",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {},
+      "Identifier": "Disconnect_SinAsesor",
+      "Type": "DisconnectParticipant",
+      "Transitions": {}
+    },
+    {
+      "Parameters": {
+        "SkipWhenDTMFBufferEnabled": "false",
+        "Text": "No pudimos procesar tu solicitud en este momento. Gracias por comunicarte con Conecta Company."
+      },
+      "Identifier": "Prompt_Salida_LoopMenuPrincipal",
+      "Type": "MessageParticipant",
+      "Transitions": {
+        "NextAction": "692972e8-868f-4233-8fa9-c4497216ea80",
+        "Errors": [
+          {
+            "NextAction": "692972e8-868f-4233-8fa9-c4497216ea80",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {},
+      "Identifier": "692972e8-868f-4233-8fa9-c4497216ea80",
+      "Type": "DisconnectParticipant",
+      "Transitions": {}
+    },
+    {
+      "Parameters": {
+        "FlowLoggingBehavior": "Enabled"
+      },
+      "Identifier": "c901236b-c1ff-46e9-bcb5-211c67a6b140",
+      "Type": "UpdateFlowLoggingBehavior",
+      "Transitions": {
+        "NextAction": "740b8000-74e0-4ba3-8ccb-189ad27b2a94"
+      }
+    },
+    {
+      "Parameters": {
+        "QueueId": "arn:aws:connect:us-east-1:******************  AQUI VA EL ARN    ************"
+      },
+      "Identifier": "AQUI VA EL IDENTIFIER",
+      "Type": "UpdateContactTargetQueue",
+      "Transitions": {
+        "NextAction": "Configurar_Idioma_LATAM",
+        "Errors": [
+          {
+            "NextAction": "Configurar_Idioma_LATAM",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "SkipWhenDTMFBufferEnabled": "false",
+        "Text": "Al aprobar las evaluaciones prácticas recibirás un certificado digital oficial emitido por Conecta Company validable en línea. \nEn un momento te comunicaremos con un asesor para más detalles."
+      },
+      "Identifier": "Resp_CertificadosFinalizacion",
+      "Type": "MessageParticipant",
+      "Transitions": {
+        "NextAction": "Transferir_ColaAgente",
+        "Errors": [
+          {
+            "NextAction": "Transferir_ColaAgente",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "SkipWhenDTMFBufferEnabled": "false",
+        "Text": "Actualmente tenemos abiertas inscripciones para: \n\n- Fundamentos de Cloud Computing\n- Atención Omnicanal con Amazon Connect\n- Arquitectura Serverless en AWS\n\nPuedes iniciar tu matrícula en nuestro portal web. \n\nSi requieres apoyo o tienes inquietudes acerca los cursos disponibles, por favor espera en línea.\n\nEn un momento te comunicaremos con un asesor para aclarar tus dudas."
+      },
+      "Identifier": "Resp_CursosDisponibles",
+      "Type": "MessageParticipant",
+      "Transitions": {
+        "NextAction": "Transferir_ColaAgente",
+        "Errors": [
+          {
+            "NextAction": "Transferir_ColaAgente",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "SkipWhenDTMFBufferEnabled": "false",
+        "Text": "El proceso de inscripción consta de 3 pasos: \n1) Completa el formulario en línea con tu documento de identidad, \n2) Selecciona el programa y horario, y \n3) Realiza el pago o aplica tu beca. \n\nSi requieres apoyo o tienes inquietudes acerca del proceso de inscripción, por favor espera en línea.\n\nEn un momento te comunicaremos con un asesor para ayudarte con tu inscripción."
+      },
+      "Identifier": "Resp_ProcesoInscripcion",
+      "Type": "MessageParticipant",
+      "Transitions": {
+        "NextAction": "Transferir_ColaAgente",
+        "Errors": [
+          {
+            "NextAction": "Transferir_ColaAgente",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "SkipWhenDTMFBufferEnabled": "false",
+        "Text": "En un momento te comunicaremos con un asesor para atender tu solicitud."
+      },
+      "Identifier": "Prompt_Transferencia_Agente",
+      "Type": "MessageParticipant",
+      "Transitions": {
+        "NextAction": "Transferir_ColaAgente",
+        "Errors": [
+          {
+            "NextAction": "Transferir_ColaAgente",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "SkipWhenDTMFBufferEnabled": "false",
+        "Text": "No logré entender tu solicitud. Por favor, elige una de las opciones disponibles:\nInscripción\nCursos y capacitaciones\nSoporte técnico\nInformación financiera\nEquipo comercial\nHablar con un agente"
+      },
+      "Identifier": "Prompt_Reintento_MenuPrincipal",
+      "Type": "MessageParticipant",
+      "Transitions": {
+        "NextAction": "MenuPrincipal_Lex",
+        "Errors": [
+          {
+            "NextAction": "MenuPrincipal_Lex",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "TargetContact": "Current",
+        "LanguageCode": "es-419"
+      },
+      "Identifier": "Configurar_Idioma_LATAM",
+      "Type": "UpdateContactData",
+      "Transitions": {
+        "NextAction": "MenuPrincipal_Lex",
+        "Errors": [
+          {
+            "NextAction": "MenuPrincipal_Lex",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "LoopCount": "2"
+      },
+      "Identifier": "Loop_Reintentos_MenuPrincipal",
+      "Type": "Loop",
+      "Transitions": {
+        "NextAction": "Prompt_Salida_LoopMenuPrincipal",
+        "Conditions": [
+          {
+            "NextAction": "Prompt_Reintento_MenuPrincipal",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "ContinueLooping"
+              ]
+            }
+          },
+          {
+            "NextAction": "Prompt_Salida_LoopMenuPrincipal",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "DoneLooping"
+              ]
+            }
+          }
+        ],
+        "Errors": [
+          {
+            "NextAction": "Prompt_Salida_LoopMenuPrincipal",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "Text": "Has seleccionado Inscripciones. \nQue deseas hacer a continuación:\n\nConsultar los cursos disponibles\nConocer el proceso de inscripción",
+        "LexV2Bot": {
+          "AliasArn": "arn:aws:lex:us-east-1:******    AQUI VA EL ARN DEL ALIAS DEL BOT    *******"
+        },
+        "LexTimeoutSeconds": {
+          "Text": "60"
+        }
+      },
+      "Identifier": "Submenu_Inscripciones",
+      "Type": "ConnectParticipantWithLexBot",
+      "Transitions": {
+        "NextAction": "Loop_Reintentos_MenuPrincipal",
+        "Conditions": [
+          {
+            "NextAction": "Resp_CursosDisponibles",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "Sub_CursosDisponibles"
+              ]
+            }
+          },
+          {
+            "NextAction": "Resp_ProcesoInscripcion",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "Sub_ProcesoInscripcion"
+              ]
+            }
+          }
+        ],
+        "Errors": [
+          {
+            "NextAction": "Loop_Reintentos_MenuPrincipal",
+            "ErrorType": "InputTimeLimitExceeded"
+          },
+          {
+            "NextAction": "Loop_Reintentos_MenuPrincipal",
+            "ErrorType": "NoMatchingCondition"
+          },
+          {
+            "NextAction": "Loop_Reintentos_MenuPrincipal",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "Text": "¡Hola! Bienvenido a Conecta Company. \n¿En qué podemos ayudarte hoy? \n\nPuedes escribir una de las opciones a continuación:\n\nInscripciones\nCursos y capacitaciones\nSoporte técnico\nInformación financiera\nEquipo comercial\nHablar con un agente",
+        "LexV2Bot": {
+          "AliasArn": "arn:aws:lex:us-east-1: ***** AQUI VA EL ARN DEL ALIAS DEL BOT DE LEX   *****"
+        },
+        "LexTimeoutSeconds": {
+          "Text": "60"
+        }
+      },
+      "Identifier": "MenuPrincipal_Lex",
+      "Type": "ConnectParticipantWithLexBot",
+      "Transitions": {
+        "NextAction": "Loop_Reintentos_MenuPrincipal",
+        "Conditions": [
+          {
+            "NextAction": "Submenu_Inscripciones",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "Inscripciones"
+              ]
+            }
+          },
+          {
+            "NextAction": "Submenu_Cursos",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "CursosCapacitaciones"
+              ]
+            }
+          },
+          {
+            "NextAction": "Prompt_Transferencia_Agente",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "SoporteTecnico"
+              ]
+            }
+          },
+          {
+            "NextAction": "Prompt_Transferencia_Agente",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "InformacionFinanciera"
+              ]
+            }
+          },
+          {
+            "NextAction": "Prompt_Transferencia_Agente",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "EquipoComercial"
+              ]
+            }
+          },
+          {
+            "NextAction": "Prompt_Transferencia_Agente",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "HablarConAgente"
+              ]
+            }
+          }
+        ],
+        "Errors": [
+          {
+            "NextAction": "Loop_Reintentos_MenuPrincipal",
+            "ErrorType": "InputTimeLimitExceeded"
+          },
+          {
+            "NextAction": "Loop_Reintentos_MenuPrincipal",
+            "ErrorType": "NoMatchingCondition"
+          },
+          {
+            "NextAction": "Loop_Reintentos_MenuPrincipal",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {},
+      "Identifier": "Transferir_ColaAgente",
+      "Type": "TransferContactToQueue",
+      "Transitions": {
+        "NextAction": "TimeOut_SinAsesorDisponible",
+        "Errors": [
+          {
+            "NextAction": "TimeOut_SinAsesorDisponible",
+            "ErrorType": "QueueAtCapacity"
+          },
+          {
+            "NextAction": "TimeOut_SinAsesorDisponible",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "Text": "Has seleccionado Cursos y capacitaciones.\nQue deseas hacer a continuación:\n\nConocer la duración y contenido de los cursos\n\nInformación sobre los certificados de finalización",
+        "LexV2Bot": {
+          "AliasArn": "arn:aws:lex:us-east-1:*******    AQUI VA EL ARN DEL ALIAS DEL BOT DE LEX   *****"
+        },
+        "LexTimeoutSeconds": {
+          "Text": "60"
+        }
+      },
+      "Identifier": "Submenu_Cursos",
+      "Type": "ConnectParticipantWithLexBot",
+      "Transitions": {
+        "NextAction": "Loop_Reintentos_MenuPrincipal",
+        "Conditions": [
+          {
+            "NextAction": "Resp_DuracionContenido",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "Sub_DuracionContenido"
+              ]
+            }
+          },
+          {
+            "NextAction": "Resp_CertificadosFinalizacion",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "Sub_CertificadosFinalizacion"
+              ]
+            }
+          }
+        ],
+        "Errors": [
+          {
+            "NextAction": "Loop_Reintentos_MenuPrincipal",
+            "ErrorType": "InputTimeLimitExceeded"
+          },
+          {
+            "NextAction": "Loop_Reintentos_MenuPrincipal",
+            "ErrorType": "NoMatchingCondition"
+          },
+          {
+            "NextAction": "Loop_Reintentos_MenuPrincipal",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "SkipWhenDTMFBufferEnabled": "false",
+        "Text": "Todos nuestros cursos tienen una duración de 4 a 8 semanas en modalidad 100 % virtual con laboratorios prácticos en AWS. \n\nEn un momento te comunicaremos con un asesor para enviarte el temario completo."
+      },
+      "Identifier": "Resp_DuracionContenido",
+      "Type": "MessageParticipant",
+      "Transitions": {
+        "NextAction": "Transferir_ColaAgente",
+        "Errors": [
+          {
+            "NextAction": "Transferir_ColaAgente",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    }
+  ]
+}
